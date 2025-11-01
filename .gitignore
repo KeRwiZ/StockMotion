@@ -1,0 +1,23 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Node modules
+node_modules/
+
+# Output and temporary data
+output_videos/
+temp_audio/
+temp_images/
+*.mp4
+*.wav
+*.m4a
+
+# IDE and OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Unused or local-only files
+server/ai_pipeline.py
